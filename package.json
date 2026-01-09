@@ -1,0 +1,14 @@
+{
+  "name": "Scrimba-Business-Card",
+  "description": "Simple business card",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
